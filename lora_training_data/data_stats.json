@@ -1,0 +1,6 @@
+{
+  "total_verses": 5,
+  "total_qa_pairs": 12,
+  "source_file": "sample_ramcharitmanas.json",
+  "output_file": "lora_training_data\\training_data.json"
+}

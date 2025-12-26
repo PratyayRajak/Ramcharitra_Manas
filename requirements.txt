@@ -1,0 +1,29 @@
+# Core dependencies for Ramcharitmanas RAG + LoRA System
+
+# Deep Learning & Embeddings
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+sentence-transformers>=2.2.2
+
+# Transformers & LoRA Fine-tuning
+transformers>=4.36.0
+peft>=0.7.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+datasets>=2.15.0
+trl>=0.7.0
+
+# Vector Database
+faiss-cpu>=1.7.4  # Use faiss-gpu if you have NVIDIA GPU with CUDA
+
+# Web UI
+gradio>=4.0.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Environment & Utils
+python-dotenv>=1.0.0
+tqdm>=4.65.0

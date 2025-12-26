@@ -1,0 +1,62 @@
+[
+  {
+    "instruction": "What does verse 1 from Balkand say?",
+    "input": "",
+    "output": "[Balkand, Doha, Verse 1]\nश्रीरामचन्द्र कृपालु भजु मन हरण भवभय दारुणम्। नवकञ्ज लोचन कञ्ज मुख कर कञ्ज पद कंजारुणम्॥"
+  },
+  {
+    "instruction": "Tell me about Ram from Ramcharitmanas",
+    "input": "",
+    "output": "According to Ramcharitmanas [Balkand, Verse 1]: श्रीरामचन्द्र कृपालु भजु मन हरण भवभय दारुणम्। नवकञ्ज लोचन कञ्ज मुख कर कञ्ज पद कंजारुणम्॥"
+  },
+  {
+    "instruction": "Explain the verse from Balkand",
+    "input": "श्रीरामचन्द्र कृपालु भजु मन हरण भवभय दारुणम्। नवकञ्ज लोचन कञ्ज मुख कर कञ्ज पद कंजारुणम्॥...",
+    "output": "This verse from Balkand (Doha 1) states: श्रीरामचन्द्र कृपालु भजु मन हरण भवभय दारुणम्। नवकञ्ज लोचन कञ्ज मुख कर कञ्ज पद कंजारुणम्॥"
+  },
+  {
+    "instruction": "What does verse 2 from Balkand say?",
+    "input": "",
+    "output": "[Balkand, Doha, Verse 2]\nकंदर्प अगणित अमित छबि नव नील नीरद सुंदरम्। पट पीत मानहुं तड़ित रूचि शुची नौमी जनक सुतावरम्॥"
+  },
+  {
+    "instruction": "Explain the verse from Balkand",
+    "input": "कंदर्प अगणित अमित छबि नव नील नीरद सुंदरम्। पट पीत मानहुं तड़ित रूचि शुची नौमी जनक सुतावरम्॥...",
+    "output": "This verse from Balkand (Doha 2) states: कंदर्प अगणित अमित छबि नव नील नीरद सुंदरम्। पट पीत मानहुं तड़ित रूचि शुची नौमी जनक सुतावरम्॥"
+  },
+  {
+    "instruction": "What does verse 3 from Balkand say?",
+    "input": "",
+    "output": "[Balkand, Doha, Verse 3]\nभजु दीनबन्धु दिनेश दानव दैत्यवंश निकन्दनम्। रघुनन्द आनन्दकन्द कोसलचन्द्र दशरथ नन्दनम्॥"
+  },
+  {
+    "instruction": "Explain the verse from Balkand",
+    "input": "भजु दीनबन्धु दिनेश दानव दैत्यवंश निकन्दनम्। रघुनन्द आनन्दकन्द कोसलचन्द्र दशरथ नन्दनम्॥...",
+    "output": "This verse from Balkand (Doha 3) states: भजु दीनबन्धु दिनेश दानव दैत्यवंश निकन्दनम्। रघुनन्द आनन्दकन्द कोसलचन्द्र दशरथ नन्दनम्॥"
+  },
+  {
+    "instruction": "What does verse 4 from Balkand say?",
+    "input": "",
+    "output": "[Balkand, Doha, Verse 4]\nसिर मुकुट कुण्डल तिलक चारू उदार अंग विभूषणम्। आजानुभुज शर चापधर संग्रामजित खरदूषणम्॥"
+  },
+  {
+    "instruction": "Tell me about Ram from Ramcharitmanas",
+    "input": "",
+    "output": "According to Ramcharitmanas [Balkand, Verse 4]: सिर मुकुट कुण्डल तिलक चारू उदार अंग विभूषणम्। आजानुभुज शर चापधर संग्रामजित खरदूषणम्॥"
+  },
+  {
+    "instruction": "Explain the verse from Balkand",
+    "input": "सिर मुकुट कुण्डल तिलक चारू उदार अंग विभूषणम्। आजानुभुज शर चापधर संग्रामजित खरदूषणम्॥...",
+    "output": "This verse from Balkand (Doha 4) states: सिर मुकुट कुण्डल तिलक चारू उदार अंग विभूषणम्। आजानुभुज शर चापधर संग्रामजित खरदूषणम्॥"
+  },
+  {
+    "instruction": "What does verse 5 from Balkand say?",
+    "input": "",
+    "output": "[Balkand, Doha, Verse 5]\nइति वदति तुलसीदास शंकर शेष मुनि मन रंजनम्। मम हृदय कुंज निवास कुरु कामादि खल दल गंजनम्॥"
+  },
+  {
+    "instruction": "Explain the verse from Balkand",
+    "input": "इति वदति तुलसीदास शंकर शेष मुनि मन रंजनम्। मम हृदय कुंज निवास कुरु कामादि खल दल गंजनम्॥...",
+    "output": "This verse from Balkand (Doha 5) states: इति वदति तुलसीदास शंकर शेष मुनि मन रंजनम्। मम हृदय कुंज निवास कुरु कामादि खल दल गंजनम्॥"
+  }
+]
