@@ -189,7 +189,7 @@ class RAGLoRASystem:
         # Filter by threshold and prepare results
         results = []
         for sim, idx in zip(similarities[0], indices[0]):
-            if sim >= similarity_threshold:
+            if idx >= 0 and sim >= similarity_threshold:
                 results.append({
                     'text': self.verses[idx],
                     'metadata': self.metadata[idx],
@@ -198,7 +198,7 @@ class RAGLoRASystem:
 
         return results
 
-    def generate_answer(self, query: str, retrieved_verses: List[Dict]) -> str:
+    def generate_answer(self, query: str, retrieved_verses: List[Dict], *, greedy: bool = False) -> str:
         """Generate answer using LoRA model with retrieved context"""
 
         if not retrieved_verses:
@@ -230,23 +230,19 @@ Relevant Verses:
 
         # Generate
         with torch.no_grad():
+            decoding = {"do_sample": False} if greedy else {
+                "do_sample": True, "temperature": 0.7, "top_p": 0.9
+            }
             outputs = self.model.generate(
                 **inputs,
                 max_new_tokens=200,
-                temperature=0.7,
-                top_p=0.9,
-                do_sample=True,
+                **decoding,
                 pad_token_id=self.tokenizer.eos_token_id
             )
 
-        # Decode
-        response = self.tokenizer.decode(outputs[0], skip_special_tokens=True)
-
-        # Extract only the response part (after "### Response:")
-        if "### Response:" in response:
-            response = response.split("### Response:")[-1].strip()
-
-        return response
+        # Decode only generated tokens even if the prompt was truncated.
+        generated = outputs[0][inputs["input_ids"].shape[1]:]
+        return self.tokenizer.decode(generated, skip_special_tokens=True).strip()
 
     def query(self, question: str, top_k: int = 3, similarity_threshold: float = 0.3) -> Dict:
         """Complete RAG + LoRA query pipeline"""

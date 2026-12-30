@@ -1,13 +1,23 @@
 # Ramcharitmanas RAG + LoRA System
 
-A complete Retrieval Augmented Generation (RAG) system with LoRA fine-tuning for querying Ramcharitmanas text.
+A research prototype for Retrieval Augmented Generation (RAG) system with LoRA fine-tuning for querying Ramcharitmanas text.
+
+## Paired adapter evaluation
+
+Does the LoRA adapter improve answers when both conditions use exactly the same verses?
+
+Run the offline harness check with `python -m unittest test_compare_adapter`. For real inference, supply the trained adapter, matching FAISS index, base weights and a JSON list of held-out questions. Use `python compare_adapter.py questions.json paired.json`. The runner retrieves once per question and uses the same quantized base, tokenizer, prompt and greedy decoding. The first pass disables the adapter. The second enables it.
+
+Start with a JSON list such as `["Which verse supports this interpretation?", "What does the passage leave unspecified?"]`. Replace these examples with grounded, independently annotated questions before evaluation. Group paraphrases together and exclude training questions. Include unanswerable controls.
+
+Have a reviewer shuffle and blind the paired answers before rating correctness, evidence support and appropriate refusal. Report retrieval misses separately and include ties. Check the 512-token input limit for truncation. The harness has been tested with a fake model. A trained-model comparison is pending.
 
 ## Features
 
 - **RAG + LoRA**: Combines semantic retrieval with fine-tuned language model
 - **4GB GPU Optimized**: Uses 4-bit quantization to fit in limited VRAM
-- **Strict Retrieval**: Similarity threshold filtering to prevent hallucination
-- **Citation Forcing**: Every answer includes verse citations
+- **Strict Retrieval**: Similarity threshold filtering to filter weak matches
+- **Evidence**: The prompt includes verse identifiers. Check generated citations manually.
 - **GPU Support**: Automatic GPU acceleration for embeddings and inference
 - **Full Pipeline**: Data preparation -> Training -> Inference
 - **Immutable Data**: Version-controlled, clean data pipeline
@@ -40,7 +50,8 @@ pratyay/
 ### 1. Clone or Navigate to Project
 
 ```bash
-cd "c:\Users\Sumit Washimkar SRW\OneDrive\Desktop\pratyay"
+git clone https://github.com/PratyayRajak/Ramcharitra_Manas.git
+cd Ramcharitra_Manas
 ```
 
 ### 2. Create Virtual Environment
